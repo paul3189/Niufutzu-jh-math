@@ -66,7 +66,7 @@
   function renderIndex() {
     var list = Object.keys(F).map(function (k) { return F[k]; }).filter(function (f) { return f.stage === STAGE; }).sort(function (a, b) { return a.no - b.no; });
     if (!INPUT) {
-      var g = '<h1>架構重建卡</h1>' +
+      var g = '<h1>觀念整理卡</h1>' +
         '<div class="fr-lead">' + (STAGE === 'jh' ? '國中' : '高中') + '學過的工具很多，但它們其實可以排成幾張表。每張卡有兩個版本：<br>' +
         '<b>空白卡</b>：只有骨架。印出來（或下載 PDF），先不看課本、自己把整個主題寫出來，寫不出來就打「?」。<br>' +
         '<b>標準版</b>：逐格的標準答案、數值例，還有連到工具地圖的複習連結。寫完再拿來對照，圈出漏的和錯的。</div><div class="fr-list">';
@@ -79,7 +79,7 @@
       APP.innerHTML = g + '</div>';
       return;
     }
-    var h = '<h1>架構重建卡</h1>' +
+    var h = '<h1>觀念整理卡</h1>' +
       '<div class="fr-lead">' + (STAGE === 'jh' ? '國中' : '高中') + '學過的工具很多，但它們其實可以排成幾張表。每張卡給你一個<b>空白骨架</b>：先不看課本、自己把整個主題寫出來，寫不出來就打「?」；' +
       '寫完按<b>「對照標準版」</b>，逐格自評，最後看要回頭複習哪些工具。<br>答案只存在這台裝置的瀏覽器裡，換裝置不會跟著走。</div><div class="fr-list">';
     list.forEach(function (f) {
