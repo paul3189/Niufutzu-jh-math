@@ -132,3 +132,4 @@
 }
 @media print,(min-width:860px){.nc.xw .lf.h .ex .exb{width:5.6em}.nc.xw .nbt .q1 .qa{flex:none}.nc.yi.wf .nr{padding:2px 0}.nc.yi.wf .nr.wide svg.f{height:72px!important;width:calc(72px*var(--r))!important}}
 @media print,(min-width:860px){.nc.bing.xw .br{padding-top:6px}}
+@media print,(min-width:860px){.nc .br>.g:has(small:empty){display:grid;align-content:center}}
